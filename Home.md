@@ -10,26 +10,12 @@ We aim to educate federal agencies about user-centered design (UCD) principles, 
 
 ## Problem we are trying to solve
 
-
 During Phase 1 of this project, we learned that there this a broad spectrum of users — 
-
-
-
-
-
-
-
-
 
 Agencies with limited exposure to these principles need resources to understand the benefits, educate their teams, gain approvals, and conduct research effectively. 
 Agencies that have been exposed to user-centered design have expressed a need for easy access to resources that empower them to conduct ongoing research.  
 
-
 Lack of exposure to user centered design principles has led the government to build and buy digital products that don't suit the needs of the user, causing a waste of time, money, and resources along with a high potential for rework. 
-
-
-
-
 
 ## Hypothesis
 
@@ -53,6 +39,20 @@ _For agencies that haven’t used UCD -_
 * _Too many complaints from users_
 * _Rework due to lack of clarity of requirements_
 * _Low traffic_
+
+## Users and Stakeholders
+
+Very broadly, the key stakeholders:
+
+* Leadership teams @ Govt agencies - CIO’s/CTO’s/CFO’s - We need a strong buy-in to this philosophy for their teams to implement the principles
+* Advocates and evangelists that serve as teachers and coaches - The Lab at OPM, USDS, 18F, DigitalGov, GSA CX office
+* Legal teams
+* Agency team managers - anybody doing the approving
+
+Users:
+
+* Product teams at agencies - Do agencies have these teams?
+* Marketing/research teams? - Do all agencies have at least one of these teams? If not, we would need to know the equivalent of these teams in the federal agencies. Doesn’t have to be a team, but anyone who administers and advocates “Users First”
 
 ## Painpoints
 
