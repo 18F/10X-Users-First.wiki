@@ -57,8 +57,9 @@ _For agencies that haven’t used UCD -_
 ## Painpoints
 
 |**Root Cause**|**Symptoms**|
-|--------------|:-----------:|
-|Lack of expertise|* Never been trained on these principlesNew to product management
-* New to product management
-* Never heard of these principles
-* Used principles once, had poor experience, gave up
+|----------|:---------|
+|Lack of expertise|<ul><li> Never been trained on these principles</li><li> New to Product management</li><li> Never heard of these principles</li><li> Used principles once, had poor experience, gave up</li></ul>
+|Doesn’t understand the Value|<ul><li>Too many newer principles causing confusion</li><li>Has never done this before</li><li> Has never spoken to the users</li><li>Doesn't have buy-in from the stakeholders</li><li> Fear of the unknown/change</li><li> Has unvalidated assumptions (thinks it takes "too much time" or "we don't have enough funding" without previous experience of those barriers</li></ul>
+|Overhead/Bandwidth issues|Too much paperwork and too many approvals <ul><li>Lack of understanding and the simplicity of the procedure </li><li> Lack of interpreting the policies</li><li> Challenging internal agency policies</li></ul>
+|Overhead/Bandwidth issues|<ul><li>Need budget friendly options</li><li> Budget cuts</li></ul>
+|Overhead/Bandwidth issues|Don't have time <ul><li>Have to push products quickly </li><li> Too much on our plate</li><li> Doesn't fit into our approach</li><ul>
