@@ -63,3 +63,4 @@ _For agencies that haven’t used UCD -_
 |Overhead/Bandwidth issues|Too much paperwork and too many approvals <ul><li>Lack of understanding and the simplicity of the procedure </li><li> Lack of interpreting the policies</li><li> Challenging internal agency policies</li></ul>
 |Overhead/Bandwidth issues|<ul><li>Need budget friendly options</li><li> Budget cuts</li></ul>
 |Overhead/Bandwidth issues|Don't have time <ul><li>Have to push products quickly </li><li> Too much on our plate</li><li> Doesn't fit into our approach</li><ul>
+|Contractors/Contracting| <ul><li>We always contract with other companies to build products and we aren't involved in the process</li><li> We have to sue the contractors in order to offer incentives</li><li> Don't have the in-house expertise</li><ul>
