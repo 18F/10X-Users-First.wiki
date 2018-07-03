@@ -2,4 +2,63 @@ Welcome to the 10X-Users-First wiki!
 
 ## Background
 
-18F and 10X are working together to research about the knowledge and understanding of user centric design and usability testing amongst the federal agencies. As part of the research, we will be reaching out to several agencies to learn about their understanding of the user centric design principles, benefits gained, hurdles and pain points they had to get over during the process. We will be using these learnings and create resources to help agencies that have not used user centric design. 
+18F is working together with 10X to research and understand the knowledge of user centric design principles and usability testing amongst the federal agencies. As part of the research, we will be reaching out to agencies ask about their implementation of user centric design principles, benefits gained, hurdles and pain points they had to overcome during the process. We will be using these learnings to create resources/tools to assist government wide agencies in implementing these principles successfully.
+
+## Vision
+
+We aim to educate federal agencies about user-centered design (UCD) principles, empowering them to use these principles to better fulfill their missions. We plan to do this by providing resources to help agencies develop their skills and gain confidence in user centered design.
+
+## Problem we are trying to solve
+
+
+During Phase 1 of this project, we learned that there this a broad spectrum of users — 
+
+
+
+
+
+
+
+
+
+Agencies with limited exposure to these principles need resources to understand the benefits, educate their teams, gain approvals, and conduct research effectively. 
+Agencies that have been exposed to user-centered design have expressed a need for easy access to resources that empower them to conduct ongoing research.  
+
+
+Lack of exposure to user centered design principles has led the government to build and buy digital products that don't suit the needs of the user, causing a waste of time, money, and resources along with a high potential for rework. 
+
+
+
+
+
+## Hypothesis
+
+Per our research from phase 1, We see that several agencies have never tried UCD and are not privy to the benefits these principles provide. We believe that agencies will need training, resources and tools for successful implementation such as:
+* Training/ training materials to learn UCD
+* Reusable/customizable one pagers for refreshing these principles
+* Documentation that helps them navigate questions about policies
+* Resources to guide the users through the various steps of implementing UCD 
+* Benefit realization documents that can be used to convince stakeholders to participate in UCD
+* We believe that a single source of information will be very useful for the users and stakeholders to navigate through the process. 
+
+_Value Hypothesis:_
+
+_When speaking to the agencies and their stakeholders, we want analyze and identify the following:_
+
+_For agencies that used UCD - The value generated_
+* _Metrics_
+
+_For agencies that haven’t used UCD -_
+* _Challenges (try to quantify) you are currently facing with your digital properties_
+* _Too many complaints from users_
+* _Rework due to lack of clarity of requirements_
+* _Low traffic_
+
+## Painpoints
+
+|**Root Cause**|**Symptoms**|
+|--------------|:-----------:|
+|Lack of expertise|* Never been trained on these principlesNew to product management
+* New to product management
+* Never heard of these principles
+* Used principles once, had poor experience, gave up
