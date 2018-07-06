@@ -47,7 +47,7 @@ Very broadly, the key stakeholders:
 * Leadership teams @ Govt agencies - CIO’s/CTO’s/CFO’s - We need a strong buy-in to this philosophy for their teams to implement the principles
 * Advocates and evangelists that serve as teachers and coaches - The Lab at OPM, USDS, 18F, DigitalGov, GSA CX office
 * Legal teams
-* Agency team managers - anybody doing the approving
+* Agency team managers - anyone with approving authority
 
 Users:
 
