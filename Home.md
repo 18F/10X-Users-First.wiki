@@ -2,57 +2,73 @@ Welcome to the 10X-Users-First wiki!
 
 ## Background
 
-18F is working together with 10X to research and understand the knowledge of user centric design principles and usability testing amongst the federal agencies. As part of the research, we will be reaching out to agencies ask about their implementation of user centric design principles, benefits gained, hurdles and pain points they had to overcome during the process. We will be using these learnings to create resources/tools to assist government wide agencies in implementing these principles successfully.
+The General Services Administration previously offered a usability testing service called **First Fridays** to support agencies with their usability testing needs. During phase 1 of this engagement, it became clear that agencies need more than usability testing support in order to successfully implement user centered design principles when building digital products. While 18F, USDS, and the Lab at OPM offer services for federal agencies that seek hands-on training, we heard from users during phase 1 that time, money, and resources can serve as a significant barrier for implementing user centered design. We want to ensure all agencies have access to valuable user centered design resources so that even agencies that aren't able to work with us can develop their ability to gather feedback from the American public that will help them improve their digital products. 
+
+In phase 2, we will conduct research to learn from federal agency leadership and program teams about their implementation of user centered design principles, their benefits gained, and the pain points they had to overcome. We hope to use these research findings in phase 3 to develop a system that assists federal agencies in implementing user centered design principles.
+
+This work is funded by [10x](https://10x.gsa.gov/). 
 
 ## Vision
 
-We aim to educate federal agencies about user-centered design (UCD) principles, empowering them to use these principles to better fulfill their missions. We plan to do this by providing resources to help agencies develop their skills and gain confidence in user centered design.
+We aim to educate federal agencies about user-centered design (UCD) principles, empowering them to use these principles to better fulfill their missions. We plan to do this by providing educational resources to help agencies develop their skills and gain confidence in user centered design.
+
+## Resources
+
+- [Phase 2 Google Drive project folder](https://drive.google.com/drive/folders/1D83lpoenuKBZFNyz63uVLMA1eBIIGC8x)
+- [On-going meta project notes](https://docs.google.com/document/d/1CuX_P09S-PF3z6MGOqYIXBfuWp-BnOaNYy2vXcB8djk/edit#)
+- [Research plan](https://docs.google.com/document/d/1SxXfDC_V0Jfogwn1G9MieGC4ZKCnWBgLJ7LMIn478F4/edit#)
+- Research notes
+- [Phase 1 Investigation report](https://docs.google.com/document/d/1HxCFhc27NguZwervykWLG8NMLAryWoPFQ1BiPKe-yAI/edit#)
+- [Phase 1 Google Drive project folder](https://drive.google.com/drive/folders/1wQ-_JfWwVz9Td4Qv2Q9U9j730x5b1-EM)
 
 ## Problem we are trying to solve
 
-During Phase 1 of this project, we learned that there this a broad spectrum of users — 
-
-Agencies with limited exposure to these principles need resources to understand the benefits, educate their teams, gain approvals, and conduct research effectively. 
-Agencies that have been exposed to user-centered design have expressed a need for easy access to resources that empower them to conduct ongoing research.  
-
-Lack of exposure to user centered design principles has led the government to build and buy digital products that don't suit the needs of the user, causing a waste of time, money, and resources along with a high potential for rework. 
-
-## Hypothesis
-
-Per our research from phase 1, We see that several agencies have never tried UCD and are not privy to the benefits these principles provide. We believe that agencies will need training, resources and tools for successful implementation such as:
-* Training/ training materials to learn UCD
-* Reusable/customizable one pagers for refreshing these principles
-* Documentation that helps them navigate questions about policies
-* Resources to guide the users through the various steps of implementing UCD 
-* Benefit realization documents that can be used to convince stakeholders to participate in UCD
-* We believe that a single source of information will be very useful for the users and stakeholders to navigate through the process. 
-
-_Value Hypothesis:_
-
-_When speaking to the agencies and their stakeholders, we want analyze and identify the following:_
-
-_For agencies that used UCD - The value generated_
-* _Metrics_
-
-_For agencies that haven’t used UCD -_
-* _Challenges (try to quantify) you are currently facing with your digital properties_
-* _Too many complaints from users_
-* _Rework due to lack of clarity of requirements_
-* _Low traffic_
+A lack of exposure to user centered design principles has led the government to build and buy digital products that don't suit the needs of the user, causing a waste of time, money, and resources along with a high potential for rework. 
 
 ## Users and Stakeholders
 
-Very broadly, the key stakeholders:
+During phase 1 of this project, we identified two primary user groups: 
 
-* Leadership teams @ Govt agencies - CIO’s/CTO’s/CFO’s - We need a strong buy-in to this philosophy for their teams to implement the principles
-* Advocates and evangelists that serve as teachers and coaches - The Lab at OPM, USDS, 18F, DigitalGov, GSA CX office
-* Legal teams
-* Agency team managers - anyone with approving authority
+- Agencies with limited exposure to user centered design who need resources to understand the benefits, educate their teams, gain approvals, and conduct research effectively. 
+- Agencies that have been exposed to user centered design that expressed a need for easy access to resources that empower them to conduct ongoing research.  
+
+Very broadly, the key stakeholders include:
+
+- Agency leadership, including CIOs, CTOs, and CFOs - We believe that leadership buy-in on agency-wide adoption of user centered design will result in teams that are empowered to implement UCD principles
+- Program leadership, including program managers and executive sponsors - As the advocates for and sponsors of key technology projects, we believe that program leadership can often have a direct influence on the team they are overseeing.
+- Advocates and evangelists that serve as teachers and coaches, including The Lab at OPM, USDS, 18F, and DigitalGov
+- Legal teams who are obligated to approval processes
 
 Users:
 
-* Product teams at agencies - Do agencies have these teams?
-* Marketing/research teams? - Do all agencies have at least one of these teams? If not, we would need to know the equivalent of these teams in the federal agencies. Doesn’t have to be a team, but anyone who administers and advocates “Users First”
+- Agency teams developing digital products
+- Marketing and/or research teams that administer and advocate for a user centered approach
+
+## Hypothesis
+
+During phase 1, we learned that federal agencies either have have limited experience with user centered design, need additional (ideally free) resources to keep growing in UCD, may have a limited understanding of its benefits,  aren't sure where to find the best information, or simply don't have the capacity to conduct research because they believe the process to be burdensome. We believe that agencies need a "single source of truth" that serves as the government's primary user centered design resource for successful implementation. That resource could include:
+
+- Training materials to learn user centered design
+- Resources that guide users through various steps of implementing user centered design (like the [18F Method Cards](https://methods.18f.gov/))
+- Examples of usability testing, with an outline on how to get started
+- Reusable / customizable one pagers that can refresh knowledge or help tackle complex processes
+- Documentation that helps them navigate policy questions
+- Benefit realization documents that can be used to convince stakeholders or leadership of the value of user centered design
+
+_Value Hypothesis:_
+
+When speaking to the agencies and their stakeholders, we want analyze and identify the following:
+
+**For agencies that used UCD -** 
+The value generated
+* Metrics
+
+**For agencies that haven’t used UCD -**
+Challenges (try to quantify) you are currently facing with your digital properties_
+* Too many complaints from users
+* Rework due to lack of clarity of requirements
+* Low traffic
+
 
 ## Painpoints
 
