@@ -26,6 +26,17 @@ We aim to educate federal agencies about user-centered design (UCD) principles, 
 
 A lack of exposure to user centered design principles has led the government to build and buy digital products that don't suit the needs of the user, causing a waste of time, money, and resources along with a high potential for rework. 
 
+## Hypothesis
+
+During phase 1, we learned that federal agencies either have have limited experience with user centered design, need additional (ideally free) resources to keep growing in UCD, may have a limited understanding of its benefits,  aren't sure where to find the best information, or simply don't have the capacity to conduct research because they believe the process to be burdensome. We believe that agencies need a "single source of truth" that serves as the government's primary user centered design resource for successful implementation. That resource could include:
+
+- Training materials to learn user centered design
+- Resources that guide users through various steps of implementing user centered design (like the [18F Method Cards](https://methods.18f.gov/))
+- Examples of usability testing, with an outline on how to get started
+- Reusable / customizable one pagers that can refresh knowledge or help tackle complex processes
+- Documentation that helps them navigate policy questions
+- Benefit realization documents that can be used to convince stakeholders or leadership of the value of user centered design
+
 ## Users and Stakeholders
 
 During phase 1 of this project, we identified two primary user groups: 
@@ -45,22 +56,9 @@ Users:
 - Agency teams developing digital products
 - Marketing and/or research teams that administer and advocate for a user centered approach
 
-## Hypothesis
-
-During phase 1, we learned that federal agencies either have have limited experience with user centered design, need additional (ideally free) resources to keep growing in UCD, may have a limited understanding of its benefits,  aren't sure where to find the best information, or simply don't have the capacity to conduct research because they believe the process to be burdensome. We believe that agencies need a "single source of truth" that serves as the government's primary user centered design resource for successful implementation. That resource could include:
-
-- Training materials to learn user centered design
-- Resources that guide users through various steps of implementing user centered design (like the [18F Method Cards](https://methods.18f.gov/))
-- Examples of usability testing, with an outline on how to get started
-- Reusable / customizable one pagers that can refresh knowledge or help tackle complex processes
-- Documentation that helps them navigate policy questions
-- Benefit realization documents that can be used to convince stakeholders or leadership of the value of user centered design
-
 ## Value Proposition Hypothesis
 
 During Phase 1 of this project, we spoke to several agencies and learnt about the work that they indulge on a day to day basis, their pain points and the gains that they intend to achieve with their work. We will validate and add to this hypothesis during phase 2:
-
-**Job** 
 
 **Gains Intended** 
 
