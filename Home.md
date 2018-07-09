@@ -56,22 +56,23 @@ During phase 1, we learned that federal agencies either have have limited experi
 - Documentation that helps them navigate policy questions
 - Benefit realization documents that can be used to convince stakeholders or leadership of the value of user centered design
 
-_Value Hypothesis:_
+## Value Proposition Hypothesis
 
-When speaking to the agencies and their stakeholders, we want analyze and identify the following:
+During Phase 1 of this project, we spoke to several agencies and learnt about the work that they indulge on a day to day basis, their pain points and the gains that they intend to achieve with their work. We will validate and add to this hypothesis during phase 2:
 
-**For agencies that used UCD -** 
-The value generated
-* Metrics
+**Job** 
 
-**For agencies that haven’t used UCD -**
-Challenges (try to quantify) you are currently facing with your digital properties_
-* Too many complaints from users
-* Rework due to lack of clarity of requirements
-* Low traffic
+**Gains Intended** 
+
+|**Gain**|**Measurement**|
+|---------|:-------------|
+|Customer Satisfaction|<ul><li>Decrease in the number of customer service tickets overtime</li><li>Task Completion</li> </ul>|
+|Cost Savings|<ul><li> Cost saved due to rework</li><li> Decrease in contracting costs</li> </ul>|
+|Time Savings| <ul><li>Time saved with customer service calls</li> <li> Time saved with requirement gathering and prioritization</li><ul>|
+|Intangible Gains|<ul><li>Risk Aversion</li> <li> Iterative development helps in validating ideas and improves agility</li></ul>|
 
 
-## Painpoints
+**Painpoints**
 
 |**Root Cause**|**Symptoms**|
 |----------|:---------|
