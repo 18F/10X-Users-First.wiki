@@ -18,7 +18,7 @@ We aim to educate federal agencies about user-centered design (UCD) principles, 
 - [Budget tracker](https://docs.google.com/spreadsheets/d/18v9aChsMoKErQ4AMyYtL9sZBiCBrpiZ7KhUxvJ4fWjA/edit#gid=70840275)
 - [On-going meta project notes](https://docs.google.com/document/d/1CuX_P09S-PF3z6MGOqYIXBfuWp-BnOaNYy2vXcB8djk/edit#)
 - [Research plan](https://docs.google.com/document/d/1SxXfDC_V0Jfogwn1G9MieGC4ZKCnWBgLJ7LMIn478F4/edit#)
-- Research notes
+- [Research notes](https://docs.google.com/document/d/1y_ShxfBPafwIjFBGNlmwjfoRPqo2TJE_6yLvKS491Jk/edit#)
 - [Phase 1 Investigation report](https://docs.google.com/document/d/1HxCFhc27NguZwervykWLG8NMLAryWoPFQ1BiPKe-yAI/edit#)
 - [Phase 1 Google Drive project folder](https://drive.google.com/drive/folders/1wQ-_JfWwVz9Td4Qv2Q9U9j730x5b1-EM)
 
