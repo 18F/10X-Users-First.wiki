@@ -63,7 +63,7 @@ During Phase 1 of this project, we spoke to several agencies and learnt about th
 **Gains Intended** 
 
 |**Gain**|**Measurement**|
-|---------|:-------------|
+|----------|:-------------|
 |Customer Satisfaction|<ul><li>Decrease in the number of customer service tickets overtime</li><li>Task Completion</li> </ul>|
 |Cost Savings|<ul><li> Cost saved due to rework</li><li> Decrease in contracting costs</li> </ul>|
 |Time Savings| <ul><li>Time saved with customer service calls</li> <li> Time saved with requirement gathering and prioritization</li><ul>|
@@ -80,3 +80,9 @@ During Phase 1 of this project, we spoke to several agencies and learnt about th
 |Overhead/Bandwidth issues|<ul><li>Need budget friendly options</li><li> Budget cuts</li></ul>
 |Overhead/Bandwidth issues|Don't have time <ul><li>Have to push products quickly </li><li> Too much on our plate</li><li> Doesn't fit into our approach</li><ul>
 |Contractors/Contracting| <ul><li>We always contract with other companies to build products and we aren't involved in the process</li><li> We have to sue the contractors in order to offer incentives</li><li> Don't have the in-house expertise</li><ul>
+
+## Risks and Mitigation
+
+|**Risk**|**Mitigation**|
+|:-----------|:---------|
+|Ownership: Products adoption is driven by its inclusion into the IT suite of products to guarantee sustainability and maintenance overtime. Products in the past have failed due to distinct ownership|When looking for owners for the product/solution, we need to ensure its inclusion into the IT suite of the holding agency|
