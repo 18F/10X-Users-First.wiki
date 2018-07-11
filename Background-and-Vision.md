@@ -10,7 +10,9 @@ This work is funded by [10x](https://10x.gsa.gov/).
 
 ## Vision
 
-We aim to educate federal agencies about user-centered design (UCD) principles, empowering them to use these principles to better fulfill their missions. We plan to do this by providing educational resources to help agencies develop their skills and gain confidence in user centered design.
+We aim to support federal agencies as they adopt user centered design principles, empowering them to advocate for user centered design while delivering easy-to-use digital products that meet the needs of their users and save taxpayer dollars. 
+
+We plan to do this by providing resources that help agencies develop their skills, get excited about learning from their users, and gain confidence in user centered design principles.
 
 ## Resources
 
