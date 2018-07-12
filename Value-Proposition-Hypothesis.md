@@ -1,4 +1,4 @@
-During phase 1 of this project, we spoke to several agencies and learned about the work that they do, focusing specifically on the barriers they face in conducting user research. We will validate and add to this hypothesis during phase 2.
+During phase 1 of this project, we spoke to several agencies to learn about the work that they do, focusing specifically on the barriers they face in conducting user research. We will validate and add to this hypothesis during phase 2.
 
 **Gains Intended** 
 
