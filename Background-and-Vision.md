@@ -40,7 +40,7 @@ During phase 1, we learned that federal agencies either have have limited experi
 - Documentation that helps them navigate policy questions
 - Benefit realization documents that can be used to convince stakeholders or leadership of the value of user centered design
 
-## Users and Stakeholders
+## Users
 
 During phase 1 of this project, we identified two primary user groups: 
 
