@@ -47,14 +47,21 @@ During phase 1 of this project, we identified two primary user groups:
 - Agencies with limited exposure to user centered design who need resources to understand the benefits, educate their teams, gain approvals, and conduct research effectively. 
 - Agencies that have been exposed to user centered design that expressed a need for easy access to resources that empower them to conduct ongoing research.  
 
-Very broadly, the key stakeholders include:
+For phase 2, we've decided to expand our user groups as follows:
+
+- **Unaware**: People in agencies who have never done user centered design and don’t know what it is or how they benefit
+- **Aware**: People in agencies who have done user centered design because they’ve been told to
+- **Engaged**: People in agencies who have never done user centered design but are interested
+- **Evangelist**: People in agencies who have done user centered design and understand the value
+
+Within these groups, we have **leaders** and **users**. We believe that leaders are made up of: 
 
 - Agency leadership, including CIOs, CTOs, and CFOs - We believe that leadership buy-in on agency-wide adoption of user centered design will result in teams that are empowered to implement UCD principles
 - Program leadership, including program managers and executive sponsors - As the advocates for and sponsors of key technology projects, we believe that program leadership can often have a direct influence on the team they are overseeing.
 - Advocates and evangelists that serve as teachers and coaches, including The Lab at OPM, USDS, 18F, and DigitalGov
 - Legal teams who are obligated to approval processes
 
-Users:
+Whereas we believe that users are made up of:
 
 - Agency teams developing digital products
 - Marketing and/or research teams that administer and advocate for a user centered approach
