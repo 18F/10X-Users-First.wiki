@@ -51,8 +51,9 @@ For phase 2, we've decided to expand our user groups as follows:
 
 - **Unaware**: People in agencies who have never done user centered design and don’t know what it is or how they benefit
 - **Aware**: People in agencies who have done user centered design because they’ve been told to
-- **Engaged**: People in agencies who have never done user centered design but are interested
-- **Evangelist**: People in agencies who have done user centered design and understand the value
+- **Interested**: People in agencies who have never done user centered design but are interested
+- **Engaged**: People in agencies who have done user centered design and understand the value
+- **Evangelist**: People in agencies who have done user centered design, understand the value, and advocate for its use.
 
 Within these groups, we have **leaders** and **users**. We believe that leaders are made up of: 
 
